@@ -9,7 +9,7 @@ class Helpers
    {
       if ($date->day >= 25) {
          return [
-            $date->copy()->startOfDay(),                          // 25-aprel
+            $date->copy()->day(25)->startOfDay(),                          // 25-aprel
             $date->copy()->addMonthNoOverflow()->day(24)->endOfDay(), // 24-may
          ];
       }
