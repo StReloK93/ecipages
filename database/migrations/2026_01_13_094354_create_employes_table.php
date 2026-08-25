@@ -16,6 +16,7 @@ return new class extends Migration {
             $table->string('table');
             $table->bigInteger('transport_list_id');
             $table->bigInteger('razryad');
+            $table->date('job_start_at')->nullable();
             $table->timestamps();
         });
     }

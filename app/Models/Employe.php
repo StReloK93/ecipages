@@ -14,6 +14,7 @@ class Employe extends Model
         'name',
         'table',
         'razryad',
+        'job_start_at',
     ];
 
 

@@ -43,6 +43,14 @@ export default {
             class: ["mb-4"],
          },
          {
+            component: PrimeInputs["DatePicker"],
+            name: "job_start_at",
+            placeholder: "Ishga kirgan kuni",
+            props: { ...globalProps, dateFormat: "yy-mm-dd" },
+            schema: yup.date().required("Majburiy maydon!"),
+            class: ["mb-4"],
+         },
+         {
             component: PrimeInputs["InputText"],
             name: "table",
             placeholder: "Tabel raqami",
@@ -75,6 +83,10 @@ export default {
       {
          field: "table",
          header: "Tabel raqami",
+      },
+      {
+         field: "job_start_at",
+         header: "Ishga kirgan kuni",
       },
       {
          field: "transport_lists",

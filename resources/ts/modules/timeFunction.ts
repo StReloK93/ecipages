@@ -82,3 +82,38 @@ export function formatDate(date: Date): {
       weekday: weekdays[date.getDay()],
    };
 }
+
+export function getDateDifference(dateString: number | undefined) {
+   if (!dateString)
+      return {
+         year: null,
+         month: null,
+         day: null,
+      };
+   const start = new Date(dateString);
+   const now = new Date();
+
+   let year = now.getFullYear() - start.getFullYear();
+   let month = now.getMonth() - start.getMonth();
+   let day = now.getDate() - start.getDate();
+
+   if (day < 0) {
+      month--;
+
+      // Oldingi oyning necha kunligini olish
+      const daysInPreviousMonth = new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+
+      day += daysInPreviousMonth;
+   }
+
+   if (month < 0) {
+      year--;
+      month += 12;
+   }
+
+   return {
+      year,
+      month,
+      day,
+   };
+}

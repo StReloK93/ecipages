@@ -104,6 +104,7 @@ export interface IEmployee {
    transport_list_id: number;
    transport_list: ITransportList;
    id?: number;
+   job_start_at?: number;
 }
 
 export interface ILavozim {

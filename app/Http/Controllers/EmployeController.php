@@ -6,6 +6,7 @@ use Illuminate\Http\Request;
 use App\Models\Employe;
 use App\Http\Resources\EmployeResource;
 use App\Models\EmployeTransportList;
+use Carbon\Carbon;
 use DB;
 class EmployeController extends BaseCrudController
 {
@@ -24,7 +25,7 @@ class EmployeController extends BaseCrudController
             ->with([
                 'transport_lists.transport_list:id,transport_type_id,name'
             ])
-            ->select('id', 'name', 'table', 'razryad')
+            ->select('id', 'name', 'table', 'razryad', 'job_start_at')
             ->get();
     }
 
@@ -39,7 +40,7 @@ class EmployeController extends BaseCrudController
             ->with([
                 'transport_lists.transport_list:id,transport_type_id,name'
             ])
-            ->select('id', 'name', 'table', 'razryad')
+            ->select('id', 'name', 'table', 'razryad', 'job_start_at')
             ->get();
     }
 
@@ -51,6 +52,10 @@ class EmployeController extends BaseCrudController
                 'name' => $request->name,
                 'table' => $request->table,
                 'razryad' => $request->razryad,
+                'job_start_at' => Carbon::parse($request->job_start_at)
+                    ->timezone('Asia/Tashkent')
+                    ->format('Y-m-d'),
+
             ]);
 
             $employe->transportLists()->sync($request->transport_lists);
@@ -69,6 +74,9 @@ class EmployeController extends BaseCrudController
                 'name' => $request->name,
                 'table' => $request->table,
                 'razryad' => $request->razryad,
+                'job_start_at' => Carbon::parse($request->job_start_at)
+                    ->timezone('Asia/Tashkent')
+                    ->format('Y-m-d'),
             ]);
 
             $employe->transportLists()->sync($request->transport_lists);

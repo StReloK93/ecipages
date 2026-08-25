@@ -20,6 +20,7 @@ class EmployeResource extends JsonResource
             "table" => $this->table,
             "transport_lists" => $this->transport_lists->pluck('transport_list_id')->all(),
             "razryad" => $this->razryad,
+            "job_start_at" => $this->job_start_at,
         ];
     }
 }
