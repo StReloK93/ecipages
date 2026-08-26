@@ -27,7 +27,10 @@
                            {{ lavozim.name }}
                         </td>
                         <td class="border border-gray-200 py-1 px-3 align-top w-20 text-center">Razryad</td>
-                        <td class="border border-gray-200 py-1 px-3 align-top w-28 text-center">Ish staji</td>
+                        <td class="border border-gray-200 py-1 px-3 align-top w-28 text-center leading-4 text-sm">
+                           Ushbu lavozimdagi <br />
+                           ish staji
+                        </td>
                      </template>
                      <td class="border border-gray-200 py-1 px-3 align-top"></td>
                   </tr>
