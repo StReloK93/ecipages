@@ -30,5 +30,6 @@ const links = [
    { name: "guide-smena", text: "Smenalar" },
    { name: "guide-transports", text: "Qurilmalar" },
    { name: "guide-employe", text: "Xodimlar" },
+   { name: "guide-slesar", text: "Ishchilar" },
 ];
 </script>

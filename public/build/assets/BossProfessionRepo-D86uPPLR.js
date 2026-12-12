@@ -1,0 +1,1 @@
+import{Z as e}from"./app-au05KiqW.js";const o="boss-profession",t={index(s=new Date){return e.post(`${o}`,{date:s})},successCurrentMonth(s){return e.post(`${o}/success-current-month`,s)},aviableBossProfessions(s=new Date){return e.post(`${o}/aviable`,{date:s})}};export{t as B};

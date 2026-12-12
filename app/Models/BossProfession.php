@@ -15,7 +15,18 @@ class BossProfession extends Model
         return $this->hasMany(BossSuccess::class);
     }
 
+    public $timestamps = false;
+
+    protected $fillable = [
+        'name',
+        'count',
+        'is_active',
+        'sort',
+    ];
+
     protected $casts = [
         'can_success' => 'boolean',
+        'is_active' => 'boolean',
+        'sort' => 'integer',
     ];
 }

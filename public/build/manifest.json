@@ -1,121 +1,130 @@
 {
-  "_BossProfessionRepo-NPbn13L-.js": {
-    "file": "assets/BossProfessionRepo-NPbn13L-.js",
+  "_BossProfessionRepo-D86uPPLR.js": {
+    "file": "assets/BossProfessionRepo-D86uPPLR.js",
     "name": "BossProfessionRepo",
     "imports": [
       "resources/ts/app.ts"
     ]
   },
-  "_ChangeRepo-Drh4RO1g.js": {
-    "file": "assets/ChangeRepo-Drh4RO1g.js",
+  "_ChangeRepo-BnBMsgsY.js": {
+    "file": "assets/ChangeRepo-BnBMsgsY.js",
     "name": "ChangeRepo",
     "imports": [
       "resources/ts/app.ts"
     ]
   },
-  "_OrganizationRepo-dMh-xp3D.js": {
-    "file": "assets/OrganizationRepo-dMh-xp3D.js",
+  "_EmployeRepo-BGbDhh4Q.js": {
+    "file": "assets/EmployeRepo-BGbDhh4Q.js",
+    "name": "EmployeRepo",
+    "imports": [
+      "resources/ts/app.ts",
+      "_PrimeInputs-GAI6ymWR.js",
+      "_index.esm-CT5ixYti.js"
+    ]
+  },
+  "_OrganizationRepo-puYecgCy.js": {
+    "file": "assets/OrganizationRepo-puYecgCy.js",
     "name": "OrganizationRepo",
     "imports": [
       "resources/ts/app.ts",
       "_index.esm-CT5ixYti.js",
-      "_PrimeInputs-BzXzK9DH.js"
+      "_PrimeInputs-GAI6ymWR.js"
     ]
   },
-  "_PrimeInputs-BzXzK9DH.js": {
-    "file": "assets/PrimeInputs-BzXzK9DH.js",
+  "_PrimeInputs-GAI6ymWR.js": {
+    "file": "assets/PrimeInputs-GAI6ymWR.js",
     "name": "PrimeInputs",
     "imports": [
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
       "resources/ts/app.ts"
     ]
   },
-  "_SmenaViewer.vue_vue_type_script_setup_true_lang-DG-8X9aL.js": {
-    "file": "assets/SmenaViewer.vue_vue_type_script_setup_true_lang-DG-8X9aL.js",
+  "_SmenaViewer.vue_vue_type_script_setup_true_lang-Bd0qOTOh.js": {
+    "file": "assets/SmenaViewer.vue_vue_type_script_setup_true_lang-Bd0qOTOh.js",
     "name": "SmenaViewer.vue_vue_type_script_setup_true_lang",
     "imports": [
-      "_index-DgsHz0xg.js",
-      "_PrimeInputs-BzXzK9DH.js",
+      "_index-DD6Q4gVC.js",
+      "_PrimeInputs-GAI6ymWR.js",
       "resources/ts/app.ts",
-      "_ChangeRepo-Drh4RO1g.js"
+      "_ChangeRepo-BnBMsgsY.js"
     ]
   },
-  "_TabButton.vue_vue_type_script_setup_true_lang-Dit9AFpX.js": {
-    "file": "assets/TabButton.vue_vue_type_script_setup_true_lang-Dit9AFpX.js",
+  "_TabButton.vue_vue_type_script_setup_true_lang-BZg01vQ7.js": {
+    "file": "assets/TabButton.vue_vue_type_script_setup_true_lang-BZg01vQ7.js",
     "name": "TabButton.vue_vue_type_script_setup_true_lang",
     "imports": [
       "resources/ts/app.ts"
     ]
   },
-  "_TransportListRepo-BB3nnDu8.js": {
-    "file": "assets/TransportListRepo-BB3nnDu8.js",
+  "_TransportListRepo-6LQmO9yI.js": {
+    "file": "assets/TransportListRepo-6LQmO9yI.js",
     "name": "TransportListRepo",
     "imports": [
       "resources/ts/app.ts",
-      "_PrimeInputs-BzXzK9DH.js",
+      "_PrimeInputs-GAI6ymWR.js",
       "_index.esm-CT5ixYti.js"
     ]
   },
-  "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js": {
-    "file": "assets/UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
+  "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js": {
+    "file": "assets/UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
     "name": "UseCrudPage.vue_vue_type_script_setup_true_lang",
     "imports": [
-      "_index-NEKnp3HI.js",
+      "_index-CdKV8EOh.js",
       "resources/ts/app.ts",
-      "_index-Tddf7Ld_.js",
-      "_index-DgsHz0xg.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
       "_index-CltI6m3I.js",
       "_index.esm-CT5ixYti.js",
-      "_index-CIYxkG-_.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js"
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js"
     ]
   },
-  "_index-BKgiFGqp.js": {
-    "file": "assets/index-BKgiFGqp.js",
+  "_index-BwbIogfS.js": {
+    "file": "assets/index-BwbIogfS.js",
+    "name": "index",
+    "imports": [
+      "resources/ts/app.ts",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js"
+    ]
+  },
+  "_index-CX6V5D-A.js": {
+    "file": "assets/index-CX6V5D-A.js",
+    "name": "index",
+    "imports": [
+      "resources/ts/app.ts",
+      "_index-SJC6tEfP.js"
+    ]
+  },
+  "_index-CdKV8EOh.js": {
+    "file": "assets/index-CdKV8EOh.js",
     "name": "index",
     "imports": [
       "resources/ts/app.ts"
-    ]
-  },
-  "_index-CIYxkG-_.js": {
-    "file": "assets/index-CIYxkG-_.js",
-    "name": "index",
-    "imports": [
-      "resources/ts/app.ts",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js"
     ]
   },
   "_index-CltI6m3I.js": {
     "file": "assets/index-CltI6m3I.js",
     "name": "index"
   },
-  "_index-DbM1k3dy.js": {
-    "file": "assets/index-DbM1k3dy.js",
-    "name": "index",
-    "imports": [
-      "resources/ts/app.ts",
-      "_index-BKgiFGqp.js"
-    ]
-  },
-  "_index-DgsHz0xg.js": {
-    "file": "assets/index-DgsHz0xg.js",
+  "_index-DD6Q4gVC.js": {
+    "file": "assets/index-DD6Q4gVC.js",
     "name": "index",
     "imports": [
       "resources/ts/app.ts"
     ]
   },
-  "_index-NEKnp3HI.js": {
-    "file": "assets/index-NEKnp3HI.js",
+  "_index-DIcz0o-J.js": {
+    "file": "assets/index-DIcz0o-J.js",
     "name": "index",
     "imports": [
       "resources/ts/app.ts"
     ]
   },
-  "_index-Tddf7Ld_.js": {
-    "file": "assets/index-Tddf7Ld_.js",
+  "_index-SJC6tEfP.js": {
+    "file": "assets/index-SJC6tEfP.js",
     "name": "index",
     "imports": [
       "resources/ts/app.ts"
@@ -146,12 +155,12 @@
     "src": "node_modules/primeicons/fonts/primeicons.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-cUMsNdDk.css",
+    "file": "assets/app-C6cUDCOB.css",
     "src": "resources/css/app.css",
     "isEntry": true
   },
   "resources/ts/app.ts": {
-    "file": "assets/app-Cpny4yOa.js",
+    "file": "assets/app-au05KiqW.js",
     "name": "app",
     "src": "resources/ts/app.ts",
     "isEntry": true,
@@ -163,6 +172,7 @@
       "resources/ts/pages/GuidePage.vue",
       "resources/ts/pages/Guides/LavozimGuidePage.vue",
       "resources/ts/pages/Guides/EmployeGuidePage.vue",
+      "resources/ts/pages/Guides/SlesarGuidePage.vue",
       "resources/ts/pages/Guides/OrganizationGuidePage.vue",
       "resources/ts/pages/Guides/TransportTypeGuidePage.vue",
       "resources/ts/pages/Guides/TransportListGuidePage.vue",
@@ -175,7 +185,7 @@
     ]
   },
   "resources/ts/pages/GuidePage.vue": {
-    "file": "assets/GuidePage-B-kMUjU1.js",
+    "file": "assets/GuidePage-BR0wRhTk.js",
     "name": "GuidePage",
     "src": "resources/ts/pages/GuidePage.vue",
     "isDynamicEntry": true,
@@ -184,184 +194,208 @@
     ]
   },
   "resources/ts/pages/Guides/EmployeGuidePage.vue": {
-    "file": "assets/EmployeGuidePage-CVRsSL0r.js",
+    "file": "assets/EmployeGuidePage-CnfuRbYw.js",
     "name": "EmployeGuidePage",
     "src": "resources/ts/pages/Guides/EmployeGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
+      "_EmployeRepo-BGbDhh4Q.js",
       "resources/ts/app.ts",
-      "_PrimeInputs-BzXzK9DH.js",
-      "_index.esm-CT5ixYti.js",
-      "_index-NEKnp3HI.js",
-      "_index-Tddf7Ld_.js",
-      "_index-DgsHz0xg.js",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
       "_index-CltI6m3I.js",
-      "_index-CIYxkG-_.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js"
+      "_index.esm-CT5ixYti.js",
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
+      "_PrimeInputs-GAI6ymWR.js"
     ]
   },
   "resources/ts/pages/Guides/LavozimGuidePage.vue": {
-    "file": "assets/LavozimGuidePage-z-ji8g2a.js",
+    "file": "assets/LavozimGuidePage-AfQFqhTA.js",
     "name": "LavozimGuidePage",
     "src": "resources/ts/pages/Guides/LavozimGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
       "resources/ts/app.ts",
-      "_PrimeInputs-BzXzK9DH.js",
+      "_PrimeInputs-GAI6ymWR.js",
       "_index.esm-CT5ixYti.js",
-      "_index-NEKnp3HI.js",
-      "_index-Tddf7Ld_.js",
-      "_index-DgsHz0xg.js",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
       "_index-CltI6m3I.js",
-      "_index-CIYxkG-_.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js"
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js"
     ]
   },
   "resources/ts/pages/Guides/OrganizationGuidePage.vue": {
-    "file": "assets/OrganizationGuidePage-CeKpnOnn.js",
+    "file": "assets/OrganizationGuidePage-B3xVg-eb.js",
     "name": "OrganizationGuidePage",
     "src": "resources/ts/pages/Guides/OrganizationGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
-      "_OrganizationRepo-dMh-xp3D.js",
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
+      "_OrganizationRepo-puYecgCy.js",
       "resources/ts/app.ts",
-      "_index-NEKnp3HI.js",
-      "_index-Tddf7Ld_.js",
-      "_index-DgsHz0xg.js",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
       "_index-CltI6m3I.js",
       "_index.esm-CT5ixYti.js",
-      "_index-CIYxkG-_.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
-      "_PrimeInputs-BzXzK9DH.js"
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
+      "_PrimeInputs-GAI6ymWR.js"
+    ]
+  },
+  "resources/ts/pages/Guides/SlesarGuidePage.vue": {
+    "file": "assets/SlesarGuidePage-B_WIz-FW.js",
+    "name": "SlesarGuidePage",
+    "src": "resources/ts/pages/Guides/SlesarGuidePage.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
+      "_EmployeRepo-BGbDhh4Q.js",
+      "resources/ts/app.ts",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
+      "_index-CltI6m3I.js",
+      "_index.esm-CT5ixYti.js",
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
+      "_PrimeInputs-GAI6ymWR.js"
     ]
   },
   "resources/ts/pages/Guides/SmenaGuidePage.vue": {
-    "file": "assets/SmenaGuidePage-cf9LMQVY.js",
+    "file": "assets/SmenaGuidePage-DNmCX2DS.js",
     "name": "SmenaGuidePage",
     "src": "resources/ts/pages/Guides/SmenaGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_index-CIYxkG-_.js",
-      "_index-BKgiFGqp.js",
+      "_index-BwbIogfS.js",
+      "_index-SJC6tEfP.js",
       "resources/ts/app.ts",
-      "_index-DgsHz0xg.js",
-      "_ChangeRepo-Drh4RO1g.js",
-      "_index-Tddf7Ld_.js",
-      "_index-DbM1k3dy.js"
+      "_index-DD6Q4gVC.js",
+      "_ChangeRepo-BnBMsgsY.js",
+      "_index-DIcz0o-J.js",
+      "_index-CX6V5D-A.js"
     ]
   },
   "resources/ts/pages/Guides/TransportGuidePage.vue": {
-    "file": "assets/TransportGuidePage-D8Jk_piw.js",
+    "file": "assets/TransportGuidePage-DxK0UUjc.js",
     "name": "TransportGuidePage",
     "src": "resources/ts/pages/Guides/TransportGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_index-CIYxkG-_.js",
+      "_index-BwbIogfS.js",
       "resources/ts/app.ts",
-      "_SmenaViewer.vue_vue_type_script_setup_true_lang-DG-8X9aL.js",
-      "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
-      "_PrimeInputs-BzXzK9DH.js",
+      "_SmenaViewer.vue_vue_type_script_setup_true_lang-Bd0qOTOh.js",
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
+      "_PrimeInputs-GAI6ymWR.js",
       "_index.esm-CT5ixYti.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
-      "_index-DgsHz0xg.js",
-      "_ChangeRepo-Drh4RO1g.js",
-      "_index-NEKnp3HI.js",
-      "_index-Tddf7Ld_.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
+      "_index-DD6Q4gVC.js",
+      "_ChangeRepo-BnBMsgsY.js",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
       "_index-CltI6m3I.js"
     ]
   },
   "resources/ts/pages/Guides/TransportListGuidePage.vue": {
-    "file": "assets/TransportListGuidePage-CtyUUYhV.js",
+    "file": "assets/TransportListGuidePage--oInrYwm.js",
     "name": "TransportListGuidePage",
     "src": "resources/ts/pages/Guides/TransportListGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
-      "_TransportListRepo-BB3nnDu8.js",
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
+      "_TransportListRepo-6LQmO9yI.js",
       "resources/ts/app.ts",
-      "_index-NEKnp3HI.js",
-      "_index-Tddf7Ld_.js",
-      "_index-DgsHz0xg.js",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
       "_index-CltI6m3I.js",
       "_index.esm-CT5ixYti.js",
-      "_index-CIYxkG-_.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
-      "_PrimeInputs-BzXzK9DH.js"
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
+      "_PrimeInputs-GAI6ymWR.js"
     ]
   },
   "resources/ts/pages/Guides/TransportTypeGuidePage.vue": {
-    "file": "assets/TransportTypeGuidePage-DHh6ZEHb.js",
+    "file": "assets/TransportTypeGuidePage-CytJKF-O.js",
     "name": "TransportTypeGuidePage",
     "src": "resources/ts/pages/Guides/TransportTypeGuidePage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_UseCrudPage.vue_vue_type_script_setup_true_lang-CcbV0Dma.js",
+      "_UseCrudPage.vue_vue_type_script_setup_true_lang-DGToaUXD.js",
       "resources/ts/app.ts",
-      "_PrimeInputs-BzXzK9DH.js",
+      "_PrimeInputs-GAI6ymWR.js",
       "_index.esm-CT5ixYti.js",
-      "_index-NEKnp3HI.js",
-      "_index-Tddf7Ld_.js",
-      "_index-DgsHz0xg.js",
+      "_index-CdKV8EOh.js",
+      "_index-DIcz0o-J.js",
+      "_index-DD6Q4gVC.js",
       "_index-CltI6m3I.js",
-      "_index-CIYxkG-_.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js"
+      "_index-BwbIogfS.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js"
     ]
   },
   "resources/ts/pages/HomePage.vue": {
-    "file": "assets/HomePage-w646SjTV.js",
+    "file": "assets/HomePage-Cz7XLOg0.js",
     "name": "HomePage",
     "src": "resources/ts/pages/HomePage.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/ts/app.ts",
-      "_PrimeInputs-BzXzK9DH.js",
-      "_OrganizationRepo-dMh-xp3D.js",
-      "_BossProfessionRepo-NPbn13L-.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
-      "_index.esm-CT5ixYti.js"
+      "_OrganizationRepo-puYecgCy.js",
+      "_BossProfessionRepo-D86uPPLR.js",
+      "_index.esm-CT5ixYti.js",
+      "_PrimeInputs-GAI6ymWR.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js"
+    ],
+    "css": [
+      "assets/HomePage-BZHZkq0Y.css"
     ]
   },
   "resources/ts/pages/LoginPage.vue": {
-    "file": "assets/LoginPage-B2cVo3gr.js",
+    "file": "assets/LoginPage-6Ze9LKCa.js",
     "name": "LoginPage",
     "src": "resources/ts/pages/LoginPage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_index-Tddf7Ld_.js",
+      "_index-DIcz0o-J.js",
       "resources/ts/app.ts",
-      "_index-DgsHz0xg.js",
-      "_index-BKgiFGqp.js",
+      "_index-DD6Q4gVC.js",
+      "_index-SJC6tEfP.js",
       "_index-CltI6m3I.js",
       "_index.esm-CT5ixYti.js"
     ]
   },
   "resources/ts/pages/OrganizationPage.vue": {
-    "file": "assets/OrganizationPage-q9QyqPt7.js",
+    "file": "assets/OrganizationPage-CFNSSsmp.js",
     "name": "OrganizationPage",
     "src": "resources/ts/pages/OrganizationPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/ts/app.ts",
-      "_TabButton.vue_vue_type_script_setup_true_lang-Dit9AFpX.js",
-      "_index-NEKnp3HI.js",
-      "_PrimeInputs-BzXzK9DH.js",
-      "_SmenaViewer.vue_vue_type_script_setup_true_lang-DG-8X9aL.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
-      "_TransportListRepo-BB3nnDu8.js",
-      "_ChangeRepo-Drh4RO1g.js",
-      "_OrganizationRepo-dMh-xp3D.js",
-      "_index-DgsHz0xg.js",
+      "_TabButton.vue_vue_type_script_setup_true_lang-BZg01vQ7.js",
+      "_index-CdKV8EOh.js",
+      "_PrimeInputs-GAI6ymWR.js",
+      "_SmenaViewer.vue_vue_type_script_setup_true_lang-Bd0qOTOh.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
+      "_TransportListRepo-6LQmO9yI.js",
+      "_ChangeRepo-BnBMsgsY.js",
+      "_OrganizationRepo-puYecgCy.js",
+      "_index-DD6Q4gVC.js",
       "_index.esm-CT5ixYti.js"
     ],
     "css": [
@@ -369,40 +403,40 @@
     ]
   },
   "resources/ts/pages/TablePage.vue": {
-    "file": "assets/TablePage-8JmGi57F.js",
+    "file": "assets/TablePage-B7B8YDC7.js",
     "name": "TablePage",
     "src": "resources/ts/pages/TablePage.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/ts/app.ts",
-      "_TabButton.vue_vue_type_script_setup_true_lang-Dit9AFpX.js",
-      "_index-NEKnp3HI.js",
-      "_TransportListRepo-BB3nnDu8.js",
-      "_ChangeRepo-Drh4RO1g.js",
-      "_OrganizationRepo-dMh-xp3D.js",
-      "_PrimeInputs-BzXzK9DH.js",
-      "_index-DbM1k3dy.js",
-      "_index-BKgiFGqp.js",
+      "_TabButton.vue_vue_type_script_setup_true_lang-BZg01vQ7.js",
+      "_index-CdKV8EOh.js",
+      "_TransportListRepo-6LQmO9yI.js",
+      "_ChangeRepo-BnBMsgsY.js",
+      "_OrganizationRepo-puYecgCy.js",
+      "_PrimeInputs-GAI6ymWR.js",
+      "_index-CX6V5D-A.js",
+      "_index-SJC6tEfP.js",
       "_index.esm-CT5ixYti.js"
     ]
   },
   "resources/ts/pages/UserRolesPage.vue": {
-    "file": "assets/UserRolesPage-BycdXHgk.js",
+    "file": "assets/UserRolesPage-CcmtfVlx.js",
     "name": "UserRolesPage",
     "src": "resources/ts/pages/UserRolesPage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_index-CIYxkG-_.js",
+      "_index-BwbIogfS.js",
       "resources/ts/app.ts",
-      "_index-Tddf7Ld_.js",
-      "_index-BKgiFGqp.js",
-      "_index-DbM1k3dy.js",
-      "_index-DgsHz0xg.js",
+      "_index-DIcz0o-J.js",
+      "_index-SJC6tEfP.js",
+      "_index-CX6V5D-A.js",
+      "_index-DD6Q4gVC.js",
       "_index.esm-CT5ixYti.js",
       "_index-CltI6m3I.js",
-      "_OrganizationRepo-dMh-xp3D.js",
-      "_BossProfessionRepo-NPbn13L-.js",
-      "_PrimeInputs-BzXzK9DH.js"
+      "_OrganizationRepo-puYecgCy.js",
+      "_BossProfessionRepo-D86uPPLR.js",
+      "_PrimeInputs-GAI6ymWR.js"
     ]
   }
 }

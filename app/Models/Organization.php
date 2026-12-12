@@ -40,4 +40,9 @@ class Organization extends Model
         return $this->hasMany(Success::class);
     }
 
+    public function boss_success(): HasMany
+    {
+        return $this->hasMany(BossSuccess::class);
+    }
+
 }

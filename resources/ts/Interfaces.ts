@@ -6,10 +6,46 @@ export interface IOrganization {
    short_name: string;
    transports: ITransport[];
    success: any[];
+   boss_success?: IBossSuccess[];
    can_success?: boolean;
    can_change?: boolean;
    transport_types: ITransportType[];
    id: number;
+}
+
+export interface IBossProfession {
+   id: number;
+   name: string;
+   count: number;
+   is_active: boolean;
+   sort: number;
+   can_success?: boolean;
+}
+
+export interface IBossSuccess {
+   id: number;
+   user_id: number;
+   boss_profession_id: number;
+   organization_id: number;
+   month: string;
+   state: boolean;
+   created_at: string;
+   user: { id: number; name: string };
+}
+
+export interface IMonthSummary {
+   month: number; // 1..12 — hisobot oyi (oldingi oyning 25-sanasidan shu oyning 24-sanasigacha)
+   state: "past" | "current" | "future" | "nodata";
+   total: number;
+   closed: number;
+   mine: number; // joriy foydalanuvchidan kutilayotgan tasdiqlar
+}
+
+export interface IYearSummary {
+   year: number;
+   current: string; // "Y-m"
+   months: IMonthSummary[];
+   prev_year_mine: number;
 }
 
 export interface ITransport {

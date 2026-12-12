@@ -1,5 +1,5 @@
 import { api } from "../modules/useFetch";
-import { InputConfig, IOrganization } from "../Interfaces";
+import { InputConfig, IOrganization, IYearSummary } from "../Interfaces";
 import * as yup from "yup";
 import { PrimeInputs, globalProps } from "@/modules/PrimeInputs";
 const baseURL = "organizations";
@@ -10,6 +10,9 @@ export default {
    },
    show(id: number) {
       return api.get<IOrganization>(`${baseURL}/${id}`);
+   },
+   yearSummary(year: number) {
+      return api.post<IYearSummary>(`${baseURL}/year-summary`, { year });
    },
    aviable(date: Date = new Date()) {
       return api.post<IOrganization[]>(`${baseURL}/aviable`, { date: date });

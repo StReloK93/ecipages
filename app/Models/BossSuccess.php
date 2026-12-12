@@ -12,11 +12,17 @@ class BossSuccess extends Model
 
     protected $fillable = [
         'boss_profession_id',
+        'organization_id',
         'month',
         'user_id',
         'state'
     ];
     protected $with = ['user'];
+
+    protected $casts = [
+        'boss_profession_id' => 'integer',
+        'organization_id' => 'integer',
+    ];
 
 
     public function user()

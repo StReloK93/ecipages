@@ -46,6 +46,7 @@ Route::controller(AuthController::class)
       Route::apiResource('lavozim', LavozimController::class);
       Route::apiResource('join-employes', LavozimController::class);
       Route::apiResource('groups', GroupController::class);
+      Route::apiResource('slesar', GroupController::class);
 
 
       Route::post('groups/transport/change', [GroupController::class, 'byTransportChange']);
@@ -57,6 +58,7 @@ Route::controller(AuthController::class)
       Route::post('organizations', [OrganizationController::class, 'index']);
       Route::post('organizations', [OrganizationController::class, 'index']);
       Route::post('organizations/aviable', [OrganizationController::class, 'aviableOrganizations']);
+      Route::post('organizations/year-summary', [OrganizationController::class, 'yearSummary']);
 
       Route::post('boss-profession/success-current-month', [BossProfessionController::class, 'successCurrentMonth']);
       Route::post('organizations/success-current-month', [OrganizationController::class, 'successCurrentMonth']);
